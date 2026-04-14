@@ -1,0 +1,21 @@
+:root{--bg:#f0f4ff;--surface:#fff;--border:#e2e8f0;--brand:#4f46e5;--brand-light:#eef2ff;--text:#1e293b;--sub:#64748b;--muted:#94a3b8;--green:#16a34a;--red:#dc2626;--orange:#ea580c;--radius:10px;--shadow:0 2px 8px rgba(0,0,0,.07)}
+*{margin:0;padding:0;box-sizing:border-box}html,body,#root{height:100%}
+body{font-family:'Noto Sans KR',sans-serif;background:var(--bg);color:var(--text);font-size:14px}
+button:not([class*="ant-"]){font-family:inherit;cursor:pointer;border:none;background:none}input:not([class*="ant-"]),textarea:not([class*="ant-"]),select:not([class*="ant-"]){font-family:inherit}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:3px}
+.btn{padding:7px 14px;border-radius:8px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:4px;transition:all .15s;cursor:pointer;border:none;white-space:nowrap}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-pri{background:var(--brand);color:#fff}.btn-green{background:var(--green);color:#fff}.btn-red{background:var(--red);color:#fff}
+.btn-ghost{background:transparent;color:var(--sub);border:1px solid var(--border)}
+.btn-sm{padding:4px 10px;font-size:11px}.btn-xs{padding:2px 7px;font-size:10px;border-radius:5px}
+.btn:not(:disabled):hover{filter:brightness(.9)}
+.card{background:var(--surface);border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow)}
+.card-header{padding:10px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:6px}
+.card-header h3{font-size:13px;font-weight:700;flex:1}
+.card-body{padding:14px}
+.badge{padding:2px 7px;border-radius:20px;font-size:10px;font-weight:700}
+.badge-active{background:#dcfce7;color:#15803d}
+.badge-inactive{background:#f1f5f9;color:#64748b}
+.toast-container{position:fixed;bottom:20px;right:20px;display:flex;flex-direction:column;gap:6px;z-index:9999}
+.toast{padding:10px 16px;border-radius:10px;font-size:12px;font-weight:600;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.toast-success{background:var(--green)}.toast-error{background:var(--red)}.toast-info{background:var(--brand)}.toast-warn{background:var(--orange)}

@@ -1,0 +1,1 @@
+{"name":"prompt-manager-backend","version":"1.0.0","main":"api.js","scripts":{"start":"node api.js","dev":"node --watch api.js"},"dependencies":{"express":"^4.18.2","fs-extra":"^11.2.0","node-fetch":"^3.3.2"}}
